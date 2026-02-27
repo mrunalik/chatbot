@@ -31,4 +31,7 @@
   }
 }
 
+.card-body {
+  scrollbar-width: none;;
+}
 
